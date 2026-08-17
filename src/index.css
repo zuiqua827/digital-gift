@@ -17,7 +17,15 @@
     --muted: #CFC1D0;
   }
 
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+  }
+
   body {
+    margin: 0;
     background-color: transparent;
     color: var(--text);
     font-family: var(--font-body);

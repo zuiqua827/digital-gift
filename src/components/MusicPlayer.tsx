@@ -13,6 +13,7 @@ export function MusicPlayer({ isPlaying, onToggle }: MusicPlayerProps) {
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 1, type: "spring" }}
       onClick={onToggle}
+      aria-label={isPlaying ? "Pause music" : "Play music"}
       className="fixed bottom-6 right-6 z-[60] w-14 h-14 rounded-full glass-panel flex items-center justify-center text-[#EFA7C1] shadow-lg overflow-hidden mb-[env(safe-area-inset-bottom,0px)]"
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.95 }}

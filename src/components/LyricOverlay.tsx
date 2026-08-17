@@ -47,7 +47,7 @@ export function LyricOverlay({ audioRef, lyrics }: LyricOverlayProps) {
             animate={{ opacity: 1, filter: 'blur(0px)', scale: 1 }}
             exit={{ opacity: 0, filter: 'blur(8px)', scale: 0.95 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col items-center text-center max-w-lg text-shadow"
+            className="flex flex-col items-center text-center w-full max-w-[90vw] md:max-w-lg mx-auto text-shadow"
           >
             <span className="text-[#EFA7C1] text-xs mb-3">✦</span>
             <div className="font-heading text-2xl md:text-3xl text-[#FFD9E4] leading-relaxed tracking-wide drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">

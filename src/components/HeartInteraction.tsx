@@ -12,7 +12,7 @@ export function HeartInteraction() {
   };
 
   return (
-    <section className="min-h-[100dvh] flex flex-col items-center justify-center relative px-6 py-20 text-center">
+    <section className="min-h-[100svh] flex flex-col items-center justify-center relative px-6 py-20 text-center">
       <AnimatePresence mode="wait">
         {stage === 0 && (
           <motion.div

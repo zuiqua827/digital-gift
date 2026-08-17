@@ -18,7 +18,7 @@ export function OpeningScene({ onOpenGift }: OpeningSceneProps) {
   };
 
   return (
-    <section className="min-h-[100dvh] flex flex-col items-center justify-center relative px-6 py-12 safe-area-pb">
+    <section className="min-h-[100svh] flex flex-col items-center justify-center relative px-6 py-12 safe-area-pb">
       {/* Background removed to show global video */}
       
       <div className="z-10 flex flex-col items-center text-center max-w-md mx-auto">
@@ -35,7 +35,7 @@ export function OpeningScene({ onOpenGift }: OpeningSceneProps) {
           initial={{ opacity: 0, filter: 'blur(10px)', y: 20 }}
           animate={{ opacity: 1, filter: 'blur(0px)', y: 0 }}
           transition={{ delay: 0.8, duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-          className="font-heading text-4xl md:text-5xl lg:text-6xl text-[#FFD9E4] font-bold mb-4 leading-tight tracking-wide text-shadow"
+          className="font-heading text-4xl md:text-5xl lg:text-6xl text-[#FFD9E4] font-bold mb-4 leading-tight tracking-wide text-shadow max-w-[90vw] break-words mx-auto"
         >
           {giftData.openingHeading.split(' ').map((word, i) => (
             <span key={i} className="block">{word}</span>

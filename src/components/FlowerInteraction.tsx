@@ -12,7 +12,7 @@ export function FlowerInteraction() {
   };
 
   return (
-    <section className="min-h-[100dvh] flex flex-col items-center justify-center relative overflow-hidden">
+    <section className="min-h-[100svh] flex flex-col items-center justify-center relative overflow-hidden">
       <div 
         className="cursor-pointer relative z-10 flex flex-col items-center justify-center"
         onClick={handleTap}
@@ -77,7 +77,7 @@ export function FlowerInteraction() {
             transition={{ delay: 1, duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
             className="absolute text-center"
           >
-            <p className="font-heading text-2xl md:text-3xl text-[#FFD9E4] mt-32 text-shadow">
+            <p className="font-heading text-2xl md:text-3xl text-[#FFD9E4] mt-24 md:mt-32 text-shadow px-4">
               {giftData.flowerMessage}
             </p>
           </motion.div>

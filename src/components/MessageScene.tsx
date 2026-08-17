@@ -23,7 +23,7 @@ export function MessageScene() {
   };
 
   return (
-    <section className="min-h-[100dvh] flex flex-col items-center justify-center px-6 relative">
+    <section className="min-h-[100svh] flex flex-col items-center justify-center px-6 relative">
       <AnimatePresence mode="wait">
         {!isReading ? (
           <motion.div
@@ -50,7 +50,7 @@ export function MessageScene() {
         ) : (
           <motion.div
             key="messages"
-            className="w-full max-w-md flex flex-col items-center text-center space-y-16"
+            className="w-full max-w-md flex flex-col items-center text-center space-y-10 md:space-y-16 px-4"
           >
             {giftData.messages.map((msg, idx) => (
               <motion.p

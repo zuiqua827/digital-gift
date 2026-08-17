@@ -24,7 +24,7 @@ export function MemoryGallery() {
   };
 
   return (
-    <section className="min-h-[100dvh] flex flex-col items-center justify-center py-20 px-6 overflow-hidden">
+    <section className="min-h-[100svh] flex flex-col items-center justify-center py-20 px-6 overflow-hidden">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -119,7 +119,7 @@ export function MemoryGallery() {
         </AnimatePresence>
       </div>
 
-      <div className="h-24 mt-8 w-full max-w-sm text-center relative z-10">
+      <div className="h-24 mt-6 md:mt-8 w-full max-w-sm text-center relative z-10 px-4">
         <AnimatePresence mode="wait">
           <motion.p
             key={currentIndex}
